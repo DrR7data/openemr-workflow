@@ -9,6 +9,8 @@ services:
     command: ['mariadbd', '--character-set-server=utf8mb4']
     container_name: mariaback
     hostname: mariaback
+    ports:
+    - 3306:3306
     volumes:
     - backupvolume:/var/lib/mysql
     environment:
